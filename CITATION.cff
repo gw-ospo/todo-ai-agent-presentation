@@ -1,0 +1,65 @@
+cff-version: 1.2.0
+message: "If you use this presentation, please cite it using the metadata below."
+type: software
+title: "How the GW OSPO Uses Skill.md and AI"
+abstract: >-
+  A ~30 minute Quarto (reveal.js) talk on how the George Washington University
+  Open Source Program Office uses AI: the skills process for reviewing marketing
+  and communications work, and why Quarto suits AI-assisted workflows.
+authors:
+  - family-names: Lippert
+    given-names: David
+    affiliation: "George Washington University Open Source Program Office"
+    orcid: "https://orcid.org/0009-0003-6444-9595" 
+repository-code: "https://github.com/gw-ospo/todo-ai-agent-presentation"
+url: "https://gw-ospo.github.io/todo-ai-agent-presentation/"
+license: MIT
+date-released: 2026-10-27
+keywords:
+  - open source program office
+  - AI agents
+  - skills
+  - Quarto
+  - reproducible research
+references:
+  - type: slides
+    title: "The Unreasonable Effectiveness of Quarto"
+    authors:
+      - family-names: Helveston
+        given-names: John Paul
+        affiliation: "George Washington University"
+        orcid: "https://orcid.org/0000-0002-2657-9191"
+    conference:
+      name: "posit::conf(2026)"
+      city: Houston
+      region: TX
+      country: US
+    year: 2026
+    url: "https://jhelvy.github.io/2026-posit-conf-quarto/"
+  - type: software
+    title: "gw-design-review"
+    authors:
+      - family-names: Barba
+        given-names: Lorena A.
+        affiliation: "George Washington University"
+        orcid: "https://orcid.org/0000-0001-5812-2711"
+    repository-code: "https://github.com/gw-ospo/gw-design-review"
+    year: 2026
+  - type: software
+    title: "gw-presentation"
+    authors:
+      - family-names: Barba
+        given-names: Lorena A.
+        affiliation: "George Washington University"
+        orcid: "https://orcid.org/0000-0001-5812-2711"
+    repository-code: "https://github.com/gw-ospo/gw-presentation"
+    year: 2026
+  - type: software
+    title: "gwospo-brand"
+    authors:
+      - family-names: Barba
+        given-names: Lorena A.
+        affiliation: "George Washington University"
+        orcid: "https://orcid.org/0000-0001-5812-2711"
+    repository-code: "https://github.com/gw-ospo/gwospo-brand"
+    year: 2026

@@ -667,6 +667,39 @@ The frame runs the open source research game live (gw-ospo.shinyapps.io/os-resea
 TODO: replace with pop-up AI museum photos and add 2-3 facts (dates, location, what visitors did). The embedded site is gw-ospo.github.io/open-source-workshop (live, needs internet); caption: good first contributions.
 :::
 
+## References {.content-slide}
+
+<div class="kicker">Credits</div>
+
+::: {.tiles .cols-2}
+::: {.tile .slim .compact}
+[Quarto and AI]{.tile-label}
+
+Helveston, J. P. (2026). *The Unreasonable Effectiveness of Quarto* [Conference presentation]. posit::conf(2026), Houston, TX.
+
+[jhelvy.github.io/2026-posit-conf-quarto](https://jhelvy.github.io/2026-posit-conf-quarto/)
+:::
+::: {.tile .slim .compact}
+[GW OSPO skills]{.tile-label}
+
+Barba, L. A. (2026). *gwospo-brand*, *gw-design-review*, *gw-presentation* [Computer software]. GW Open Source Program Office.
+
+[github.com/gw-ospo](https://github.com/gw-ospo)
+:::
+:::
+
+::: {.tile .slim .compact}
+[Cite this deck]{.tile-label}
+
+Lippert, D. (2026). *How the GW OSPO Uses Skill.md and AI* [Slides]. GW Open Source Program Office.
+
+[github.com/gw-ospo/todo-ai-agent-presentation](https://github.com/gw-ospo/todo-ai-agent-presentation)
+:::
+
+::: notes
+Citations are in APA style; the machine-readable version is CITATION.cff in the repo (GitHub's "Cite this repository" button reads it). Photo of Lorena Barba: CC BY 3.0, via Wikimedia Commons.
+:::
+
 <!-- ============ PART 4: ORB + OSPO RADAR (~6 min) ============ -->
 
 ## Thank you {.dark .big-idea .rule background-color="#00223E"}

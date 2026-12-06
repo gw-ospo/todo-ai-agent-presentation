@@ -24,6 +24,11 @@ GitHub Pages: serve from the repository root on `main` (`.nojekyll` is included)
 
 `_gw-assets.scss` is generated from the SVGs in `assets/` (inlined as base64 so the deck is self-contained).
 
+## Cite
+
+See [CITATION.cff](CITATION.cff) (GitHub's "Cite this repository" button reads it). The deck also credits
+Lorena Barba (the GW OSPO skills) and John Paul Helveston (*The Unreasonable Effectiveness of Quarto*, posit::conf 2026).
+
 ## License
 
 Code: see LICENSE. GW logos and graphic elements are not licensed for reuse; see the gw-presentation repo.
